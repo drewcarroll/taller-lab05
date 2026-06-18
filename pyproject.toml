@@ -1,0 +1,22 @@
+[project]
+name = "production-rag"
+version = "0.1.0"
+description = "Lab 05 - A production RAG system: hybrid retrieval (Lab 04) + Groq generation with citations, plus rate limiting, semantic caching, LLM-as-judge evaluation, and a metrics endpoint."
+requires-python = ">=3.11"
+dependencies = [
+    "pinecone",
+    "fastapi",
+    "uvicorn",
+    "pydantic",
+    "python-dotenv",
+    "model2vec",
+    "numpy",
+    "groq",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+bypass-selection = true

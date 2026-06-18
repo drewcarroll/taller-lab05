@@ -1,0 +1,8 @@
+pinecone
+fastapi
+uvicorn
+pydantic
+python-dotenv
+model2vec
+numpy
+groq
